@@ -1,0 +1,128 @@
+{
+  "notice": "All entries below are Sample data.",
+  "faqs": [
+    {
+      "category": "Admissions",
+      "questions": [
+        "How do I apply for admission?",
+        "What is the admission procedure?"
+      ],
+      "keywords": [
+        "admission",
+        "admissions",
+        "apply",
+        "application",
+        "enroll",
+        "enrolment",
+        "documents"
+      ],
+      "answer": "You can apply for admission by visiting the college's official website, filling out the application form, uploading the required documents and submitting the form.."
+    },
+    {
+      "category": "Admissions",
+      "questions": [
+        "Which courses are available?",
+        "What programs can I study?"
+      ],
+      "keywords": [
+        "courses",
+        "course",
+        "programs",
+        "programmes",
+        "degrees",
+        "subjects"
+      ],
+      "answer": "Our college offers various undergraduate and postgraduate courses in different disciplines"
+    },
+    {
+      "category": "Academics",
+      "questions": [
+        "What are the college timings?",
+        "What time does college start?"
+      ],
+      "keywords": [
+        "timings",
+        "timing",
+        "college hours",
+        "start time",
+        "opening time",
+        "class schedule"
+      ],
+      "answer": " College hours are 9:00 AM to 4:00 PM on weekdays."
+    },
+    {
+      "category": "Academics",
+      "questions": [
+        "What is the minimum attendance requirement?",
+        "How much attendance do I need?"
+      ],
+      "keywords": [
+        "attendance",
+        "minimum attendance",
+        "attendance requirement",
+        "attendance percentage",
+        "absent"
+      ],
+      "answer": "  a 75% attendance requirement is required for all students."
+    },
+    {
+      "category": "Academics",
+      "questions": [
+        "Who is the principal?",
+        "What is the principal's name?"
+      ],
+      "keywords": [
+        "principal",
+        "head of college",
+        "college head"
+      ],
+      "answer": " The principal is Mr XYZ."
+    },
+    {
+      "category": "Examinations",
+      "questions": [
+        "What are the examination rules?",
+        "What should I know before an exam?"
+      ],
+      "keywords": [
+        "examination",
+        "examinations",
+        "exam",
+        "exams",
+        "test rules",
+        "hall ticket",
+        "exam rules"
+      ],
+      "answer": " Students may need their college ID and exam admission document."
+    },
+    {
+      "category": "Facilities",
+      "questions": [
+        "Where is the library?",
+        "How do I find the library?"
+      ],
+      "keywords": [
+        "library",
+        "books",
+        "reading room",
+        "library location"
+      ],
+      "answer": " The library is on the first floor of the main building."
+    },
+    {
+      "category": "Facilities",
+      "questions": [
+        "Does the college provide hostel facilities?",
+        "Is there a hostel?"
+      ],
+      "keywords": [
+        "hostel",
+        "dormitory",
+        "accommodation",
+        "student housing",
+        "stay on campus"
+      ],
+      "answer": " Hostel availability is been available. Contact the college office for confirmed details."
+    }
+  ]
+}
